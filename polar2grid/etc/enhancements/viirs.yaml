@@ -40,11 +40,17 @@ enhancements:
           palettes:
             - {colors: ylorrd, min_value: 0, max_value: 250}
 
-  # VIIRS EDR Flood - Configured in Satpy
-#  viirs_water_detection:
-#    name: WaterDetection
-#    sensor: viirs
-#    operations: {}
+  WaterDetection:
+    name: WaterDetection
+    sensor: viirs
+    operations:
+      - name: colorize
+        method: !!python/name:polar2grid.enhancements.shared.colorize
+        kwargs:
+          palettes:
+            - filename: colormaps/viirs_edr_flood_water_detection.cmap
+              min_value: 0.0
+              max_value: 200.0
 
   veg_index:
     standard_name: normalized_difference_vegetation_index
