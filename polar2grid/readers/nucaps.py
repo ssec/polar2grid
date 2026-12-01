@@ -23,7 +23,7 @@
 used by specifying the name ``nucaps`` to the ``polar2grid.sh`` script.
 Files for this reader should follow the naming scheme:
 
-    NUCAPS-EDR_v1r0_npp_s201603011158009_e201603011158307_c201603011222270.nc
+    NUCAPS-EDR_v3r2_n21_s202612010926249_e202612010926547_c202612010953280.nc
 
 This reader's default resampling algorithm is ``ewa`` for Elliptical Weighted
 Averaging resampling. The ``--weight-delta-max`` parameter is set to 40 and the
