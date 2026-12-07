@@ -217,6 +217,7 @@ geo2grid_excludes = [
     "examples/amsr2_example.rst",
     "examples/amsr2_gaasp_example.rst",
     "examples/jpss_aws_marketplace.rst",
+    "examples/metimage_example.rst",
     "examples/modis_example.rst",
     "examples/viirs_edr_example.rst",
     "examples/viirs_example.rst",
