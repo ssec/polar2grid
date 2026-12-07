@@ -6,6 +6,15 @@ Version 3.3.0 (unreleased)
 
 * New Metop-SG METimage (VII) Level 1b reader.
 * New Metop-SG MicroWave Sounder (MWS) reader.
+* New JPSS VIIRS Cryosphere EDR readers, including:
+
+  * Ice Concentration, Ice Surface Temperature
+  * Ice Age, Ice Thickness
+
+* New JPSS OMPS EDR readers.
+* New JPSS VIIRS RGBs supported.
+* GAASP Windspeed array now supported.
+* Code cleanup, bug fixes and efficiency improvements.
 
 Version 3.2.0 (2026-03-02)
 --------------------------
