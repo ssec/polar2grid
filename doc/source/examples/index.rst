@@ -6,6 +6,7 @@ Examples
 
     :polar2grid:viirs_example
     :polar2grid:modis_example
+    :polar2grid:metimage_example
     :polar2grid:acspo_example
     :polar2grid:viirs_edr_example
     :polar2grid:amsr2_example
