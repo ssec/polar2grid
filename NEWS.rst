@@ -17,6 +17,8 @@ Version 3.3.0 (unreleased)
 * New JPSS VIIRS RGBs supported.
 * GAASP Windspeed array now supported.
 * Code cleanup, bug fixes and efficiency improvements.
+* Removed the bin/download_pyspectral_data.sh script. The pyspectral data it
+  downloads is already included in this bundle.
 
 Version 3.2.0 (2026-03-02)
 --------------------------
