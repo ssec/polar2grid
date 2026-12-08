@@ -85,12 +85,12 @@ Create an image centered on the city of Houston, Texas. Use the
 
     p2g_grid_helper.sh houston -95.36 29.75 750 750 1000 750 > houston_grid.yaml
 
-Provide my new grid defintion to polar2grid.sh to create a true color 
+Provide my new grid definition to polar2grid.sh to create a true color 
 image over my defined region.
 
 .. code-block:: bash
 
-    polar2grid.sh -r metimage_l1b_nc -w geotiff -p true_color --grid-configs houston_grid.yaml -g houston -f
+    polar2grid.sh -r metimage_l1b_nc -w geotiff -p true_color --grid-configs houston_grid.yaml -g houston -f W_XX-EUMETSAT-Darmstadt,SAT,SGA1-VII-1B-RAD_C_EUMT_20261112155737_L_V_20261105161143_20261105162422_C_N_T__.nc
 
 Now add custom coastlines, borders and latitude/longitude grid lines to the true color
 image, and write the output to the file "my_metimage_file.png".

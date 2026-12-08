@@ -57,7 +57,7 @@ references our SST product is listed below.
 This is used in the Polar2Grid software to define the range of brightness
 values in the output GeoTIFF file (0-255) to the temperatures they represent - in this
 case 267.317 K to 309.816 K. There are a number of different sea surface temperature
-arrays defined in the the generic.yaml file that allow Polar2Grid to support previous versions of
+arrays defined in the generic.yaml file that allow Polar2Grid to support previous versions of
 the ACSPO SST files.
 
 The scaling is done linearly. The output greyscale image below shows the
@@ -164,7 +164,7 @@ by creating our own local rescaling. This allows us to use the
 full range of brightness values. In order to do this, I need to create a new
 rescaling `yaml` file that I will then provide to polar2grid.sh.
 
-I chose an enhancment name of `great_lakes_sst` and will use the same standard_name of
+I chose an enhancement name of `great_lakes_sst` and will use the same standard_name of
 `sea_surface_subskin_temperature` and then redefine the relationship between the brightness
 values and the data.  I tighten the temperature range to be between 275.0 K and 305.0 K.  The contents of
 my new rescale yaml file is shown below (`my_rescale.yaml`).
@@ -259,7 +259,7 @@ in those units.
       --colorbar-height 35
 
 I can also use the same add_coastlines.sh command to overlay maps
-including borders and latitiude longitude grids. For example, if
+including borders and latitiude/longitude grids. For example, if
 I execute the command,
 
 .. code-block:: bash
@@ -285,4 +285,4 @@ Degrees Celsius with border overlays.
     :width: 95%
     :align: center
 
-    Final NOAA-20 VIIRS ACSPO SST image created from data acquired by direct broadcast on 10 August 2022 beginning at 18: UTC. The image creation includes re-gridding, re-scaling, applying a color enhancement using a color table and map overlays.
+    Final NOAA-20 VIIRS ACSPO SST image created from data acquired by direct broadcast on 10 August 2022 beginning at 18:43 UTC. The image creation includes re-gridding, re-scaling, applying a color enhancement using a color table and map overlays.

@@ -24,7 +24,7 @@ Execution Examples
 
     polar2grid.sh -r avhrr_l1b_aapp -w geotiff --list-products -f hrpt_M03*.l1b
 
-    polar2grid.sh -r avhrr_l1b_aapp -w geotiff -f 
+    polar2grid.sh -r avhrr_l1b_aapp -w geotiff -f hrpt_M03_20251226_1522_37032.l1b
 
     polar2grid.sh -r avhrr -w geotiff -p band3a_vis band4_bt -f hrpt_M03_20251226_1522_37032.l1b
 

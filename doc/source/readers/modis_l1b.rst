@@ -58,7 +58,7 @@ Geolocation files are also required.
 Creation of true color RGBs includes the following steps:
 
     * Atmospheric :ref:`Rayleigh Scattering Correction <crefl_rayleigh_correction>` of the RGB visible reflectances.
-    * Creation of reflectances through :ref:`division by the cosine of the soloar zenith angle <sunz_correction>`.
+    * Creation of reflectances through :ref:`division by the cosine of the solar zenith angle <sunz_correction>`.
     * Combining the 3 channels into a 24 bit output file.
     * :ref:`Sharpening of the image <ratio_sharpening>` to full 250m resolution
       if the MODIS 250m Band 1 is provided as input.

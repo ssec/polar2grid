@@ -65,7 +65,7 @@ and reprojected to the default Platte Carrée projection:
     ``polar2grid.sh -r amsr2_l2_gaasp -w geotiff -f <path_to_l1b_file>``
 
 As an example, to create the default set of GeoTIFF images from the AMSR2
-GAASP Level 2 product files acquired in Alaska on 29 January 2025, at 22:27 23:35 UTC,
+GAASP Level 2 product files acquired in Alaska on 29 January 2025, at 22:27 UTC,
 we would use the following command. Please note that we
 are using the `polar_alaska` Polar2Grid grid projection for this data:
 
