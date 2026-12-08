@@ -1,7 +1,3 @@
-.. raw:: latex
-
-    \newpage
-
 Working with Data from the JPSS AWS Marketplace
 -----------------------------------------------
 
@@ -38,10 +34,6 @@ includes coverage of the entire Western United States on 1 December 2026. `The N
 that day <https://www.ssec.wisc.edu/datacenter/polar_orbit_tracks/data/NOAA21/2026/2026_12_01_335/NA.gif>`_
 is overlaid on a map as shown below.
 
-.. raw:: latex
-
-    \newpage
-
 .. figure:: ../_static/example_images/NOAA21_NA_orbit_track_2026_12_01.gif
     :width: 80%
     :align: center
@@ -73,10 +65,6 @@ The outcome is a 5 granule true color GeoTIFF image starting at 20:43 UTC
 and ending at 20:50 UTC. The image is shown below
 (``noaa21_viirs_true_color_20261201_204314_wgs84_fit.tif``) with
 added border and grid overlays.
-
-.. raw:: latex
-
-    \newpage
 
 .. figure:: ../_static/example_images/NOAA21_VIIRS_Aggregated_AWS_example.png
     :width: 100%

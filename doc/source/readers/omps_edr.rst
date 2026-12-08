@@ -16,10 +16,6 @@ Command Line Arguments
 Execution Examples
 -----------------------
 
-.. raw:: latex
-
-    \begin{minipage}{\linewidth}
-
 Examples:
 
 .. code-block:: bash
@@ -37,7 +33,3 @@ Examples:
     polar2grid.sh -r omps_edr -w hdf5 --add-geolocation --dtype float32 --no-filter-ozone-by-error-flag -f V8TOZ-EDR_*.nc
 
     polar2grid.sh -r omps_edr -w awips_tiled -p ColumnAmountO3 s_ColumnamountSO2_STL -g lcc_conus_1km --sector-id LCC --letters --compress -f /omps/V8TOS*.nc
-
-.. raw:: latex
-
-    \end{minipage}
