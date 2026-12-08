@@ -6,6 +6,17 @@ Version 3.3.0 (unreleased)
 
 * New Metop-SG METimage (VII) Level 1b reader.
 * New Metop-SG MicroWave Sounder (MWS) reader.
+* New JPSS VIIRS Cryosphere EDR readers, including:
+
+  * Ice Concentration, Ice Surface Temperature
+  * Ice Age, Ice Thickness
+
+* New JPSS OMPS EDR readers.
+* New Metop-SG METimage example section.
+* Updated JPSS AWS example section.
+* New JPSS VIIRS RGBs supported.
+* GAASP Windspeed array now supported.
+* Code cleanup, bug fixes and efficiency improvements.
 * Removed the bin/download_pyspectral_data.sh script. The pyspectral data it
   downloads is already included in this bundle.
 

@@ -31,9 +31,9 @@
 The files are from the Visible/Infrared Imager Radiometer Suite (VIIRS)
 instrument. The VIIRS L1B reader analyzes the user provided filenames
 to determine if a file can be used. Files usually have the following
-naming scheme (example from the SNPP VIIRS instrument)::
+naming scheme (example from the JPSS-2 VIIRS instrument)::
 
-    VL1BI_snpp_d20160101_t185400_c20160301041812.nc
+    VJ202MOD.A2026333.2124.021.2026334025329.nc
 
 The VIIRS L1B reader supports all instrument spectral bands, identified as
 the products shown below.  Geolocation files must be included when

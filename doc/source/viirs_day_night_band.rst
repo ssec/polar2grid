@@ -28,7 +28,7 @@ radiance values and scale them based upon three regimes:
 
 * Day – Solar zenith angles less than 88 degrees,
 * Twilight or Terminator Region – Solar Zenith angles between 88 and 100 degrees, and
-* Night – Solar Zenith Angles less than 100 degrees.
+* Night – Solar Zenith Angles greater than 100 degrees.
 
 For each of these regions, a histogram equalization is calculated,
 excluding data that falls beyond 4 standard deviations of the mean.

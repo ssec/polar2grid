@@ -52,13 +52,13 @@ The GeoTIFF image for AMSR2 89.0ah GHz band is displayed below.
     :width: 40%
     :align: center
 
-    GCOMW-1 AMSR2 L1B 89.0ah GHz brightness temperatures using default scaling.  Data set was observed at 23:35 UTC on 10 Setember 2022.
+    GCOMW-1 AMSR2 L1B 89.0ah GHz brightness temperatures using default scaling.  Data set was observed at 23:35 UTC on 10 September 2022.
 
 Naval Research Lab (NRL) Image Reproductions
 ********************************************
 
-Polar2Grid inclues the capability to reproduce the AMSR2 color enhanced
-images staged on the the Naval Research Lab (NRL) tropical cyclone
+Polar2Grid includes the capability to reproduce the AMSR2 color enhanced
+images staged on the Naval Research Lab (NRL) tropical cyclone
 page:  http://www.nrlmry.navy.mil/TC.html
 
 First, create a reprojected GeoTIFF in Lambert Conic Conformal (LCC) projection
@@ -100,4 +100,4 @@ This command adds the enhancement to the original GeoTIFF.  The rescaled and fin
     :width: 60%
     :align: center
 
-    GCOMW-1 AMSR2 L1B 89.0A/H GHz brightness temperatures reprojected in Lambert Conic Conformal Projection and rescaled (left), and with a color table applied (right) using the Naval Research Lab color ehancement. The data set was collected at 23:35 UTC on 10 September 2022.
+    GCOMW-1 AMSR2 L1B 89.0A/H GHz brightness temperatures reprojected in Lambert Conic Conformal Projection and rescaled (left), and with a color table applied (right) using the Naval Research Lab color enhancement. The data set was collected at 23:35 UTC on 10 September 2022.

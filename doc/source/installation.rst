@@ -144,7 +144,7 @@ See :doc:`getting_started` for more information on running |project|.
 
     .. code-block:: bash
 
-        CSPP_POLAR2GRID_V3.2_TEST_DATA.tar.gz
+        CSPP_POLAR2GRID_V3.3_TEST_DATA.tar.gz
 
     The test data should be unpacked in a directory separate from the |project|
     installation:
@@ -152,7 +152,7 @@ See :doc:`getting_started` for more information on running |project|.
     .. code-block:: bash
 
         cd $HOME
-        tar xf CSPP_POLAR2GRID_V3.2_TEST_DATA.tar.gz
+        tar xf CSPP_POLAR2GRID_V3.3_TEST_DATA.tar.gz
 
     This will create a ``polar2grid_test`` directory containing the test input,
     output, and verification scripts for both MODIS and VIIRS instruments.

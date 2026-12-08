@@ -37,7 +37,7 @@ Examples:
 
     polar2grid.sh -r viirs_edr_active_fires -w geotiff --list-products -f ../active_fire_edr/AFMOD*.nc
 
-    polar2grid.sh -r viirs_edr_active_fires -w geotiff -p confidence_cat T4 img_edr/AFIMG*.nc
+    polar2grid.sh -r viirs_edr_active_fires -w geotiff -p confidence_cat T4 -f img_edr/AFIMG*.nc
 
     polar2grid.sh -r viirs_edr_active_fires -w geotiff -g lcc_aus -p confidence_pct T13  -f AFMOD_j01_d20191120_t1513353_e1514581_b10389_c20191121192444396115_cspp_dev.nc
 

@@ -17,7 +17,7 @@ Examples:
 
 .. code-block:: bash
 
-    polar2grid.sh -r aspo -w geotiff -h
+    polar2grid.sh -r acspo -w geotiff -h
 
     polar2grid.sh -r acspo -w geotiff --list-products -f /noaa21/20260218164100-CSPP-L2P_GHRSST-SSTsubskin-VIIRS_N21-ACSPO_V2.80-v02.0-fv01.0.nc
 
@@ -27,4 +27,4 @@ Examples:
 
     polar2grid.sh -r acspo -w awips_tiled --num-workers 4 --grid-coverage 0 -g lcc_conus_750 --sector-id LCC --letters --compress -f 20260218173600-CSPP-L2P_GHRSST-SSTsubskin-VIIRS_N20*.nc
 
-    polar2grid.sh -r acspo -w awips_tiled -g merc_pacific_300 --sector-id Pacific --letters --compress -f *CSPP-L2P_GHRSST-SSTskin-VIIRS_NPP-ACSPO*.nc
+    polar2grid.sh -r acspo -w awips_tiled -g merc_pacific_300 --sector-id Pacific --letters --compress -f *CSPP-L2P_GHRSST-SSTsubskin-VIIRS_N21-ACSPO*.nc

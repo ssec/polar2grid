@@ -57,7 +57,7 @@ Creation of true color RGBs includes the following steps:
 
     * Atmospheric :ref:`Rayleigh Scattering Correction <crefl_rayleigh_correction>` of the RGB visible reflectances.
     * Combining the 3 channels into a 24 bit output file.
-    * :ref:`Sharpening of the image <ratio_sharpening>` to full 350m resolution
+    * :ref:`Sharpening of the image <ratio_sharpening>` to full 375m resolution
       if the VIIRS I-Band 1 and I-Band Geolocation files (GITCO prefix) are provided as input.
     * Application of a :ref:`non-linear enhancement <nonlinear_true_color_scaling>`.
 
@@ -72,7 +72,7 @@ to create a "true color" image (see above). These combinations can be used to
 highlight features in the observations that may not be easily identified in
 individual band imagery. |project| can readily create a preconfigured legacy
 false color (product false_color) GeoTIFF 24 bit image that consists of a combination
-:ref:`RGB (Red, Green, Blue) image <explain_rgb_composite>` using uses Red:VIIRS M-Band 11 (2.25 μm),
+:ref:`RGB (Red, Green, Blue) image <explain_rgb_composite>` using Red:VIIRS M-Band 11 (2.25 μm),
 Green:VIIRS M-Band 7 (.87 μm) and Blue:VIIRS M-Band 5 (.67 μm).
 This band combination is very effective at distinguishing land/water boundaries
 as well as burn scars.
@@ -84,7 +84,7 @@ Creation of VIIRS legacy false color RGBs includes the following steps:
 
     * Atmospheric :ref:`Rayleigh Scattering Correction <crefl_rayleigh_correction>` of the RGB visible reflectances.
     * Combining the 3 channels into a 24 bit output file.
-    * :ref:`Sharpening of the image <ratio_sharpening>` to full 350m resolution
+    * :ref:`Sharpening of the image <ratio_sharpening>` to full 375m resolution
       if the VIIRS I-Band 2 and I-Band Geolocation files (GITCO prefix) are provided as input.
     * Application of a :ref:`non-linear enhancement <nonlinear_true_color_scaling>`.
 

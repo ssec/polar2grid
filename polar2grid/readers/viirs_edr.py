@@ -25,7 +25,7 @@ EDR reader requires filenames to match one of a couple different standard
 filename schemes used for official products. EDR files are typically named
 as below::
 
-    JRR-AOD_v3r2_npp_s202307230941369_e202307230943011_c202307231038217.nc
+    JRR-AOD_v3r2_n21_s202612011907540_e202612011909187_c202612012003027.nc
 
 The VIIRS EDR reader supports most JPSS Risk Reduction (JRR) enterprise algorithm
 output. The VIIRS EDR reader can be specified to the ``polar2grid.sh`` script

@@ -30,7 +30,7 @@ Execution Examples
 
     polar2grid.sh -r mirs -w awips_tiled --num-workers 4 --grid-coverage 0 -g merc_pacific_1km --sector-id Pacific --letters --compress -p swe tpw sea_ice rain_rate btemp_89v1 -f /metopc/NPR-MIRS-IMG_v11r9_ma3_s202602111553000_e202602111605000_c202602111613350.nc
 
-    polar2grid.sh -r mirs -w awips_tiled --bt-channels -g lcc_conus_750 --sector-id LCC --letters --compress -f ../input/NPR-MIRS-IMG_v11r9_npp_s202602181711063_e202602181722179_c202602181745360.nc
+    polar2grid.sh -r mirs -w awips_tiled --bt-channels -g lcc_conus_750 --sector-id LCC --letters --compress -f ../input/NPR-MIRS-IMG_v11r9_n21_s202612010736324_e202612010747440_c202612010811320.nc
 
     polar2grid.sh -r mirs -w hdf5 --add-geolocation --dtype float32 -f ../metopc/NPR-MIRS-IMG_v11r9_ma3_s202602111553000_e202602111605000_c202602111613350.nc
 

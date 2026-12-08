@@ -13,20 +13,23 @@ Command Line Arguments
     :prog: polar2grid.sh -r omps_edr -w <writer>
     :passparser:
 
+Execution Examples
+-----------------------
+
 Examples:
 
 .. code-block:: bash
 
-    $POLAR2GRID_HOME/bin/polar2grid.sh -r omps_edr -w geotiff -h
+    polar2grid.sh -r omps_edr -w geotiff -f <path to files>/<list of files>
 
-    polar2grid.sh -r omps_edr -w geotiff --list-products -f V8TOZ-EDR_v4r3_j01_s202604071740387_e202604071741162_c202604071754380.nc
+    polar2grid.sh -r omps_edr -w geotiff -h
 
-    polar2grid.sh -r omps_edr -w geotiff -f /omps/edr/
+    polar2grid.sh -r omps_edr -w geotiff --list-products -f ../edr/V8TOZ-EDR_v4r3_j01_s202604071737340_e202604071738115_c202604071754350.nc
 
-    polar2grid.sh -r omps_edr -w geotiff -p ColumnAmountO3 --no-filter-ozone-by-error-flag --no-filter-eclipse -f ../omps/V8TOZ-EDR_v4r3_j01_*.nc
+    polar2grid.sh -r omps_edr -w geotiff -p ColumnAmountO3 AerosolIndex Reflectivity331 -f omps/V8TOZ-EDR*.nc
 
-    polar2grid.sh -r omps_edr -w geotiff -p s_ColumnamountSO2_PBL --no-filter-negative-so2 -f ../omps/V8TOS-EDR_v4r5_j02_*.nc
+    polar2grid.sh -r omps_edr -w geotiff -g polar_alaska -p s_ColumnamountSO2_TRL s_ColumnamountSO2_STL --no-filter-negative-so2 -f V8TOS-EDR_v4r5_n21_s202606221748558_e202606221749333_c202606222024346.nc
 
-    polar2grid.sh -r omps_edr -w geotiff -p AerosolIndex Reflectivity331 -g lcc_fit -f ../omps/*.nc
+    polar2grid.sh -r omps_edr -w hdf5 --add-geolocation --dtype float32 --no-filter-ozone-by-error-flag -f V8TOZ-EDR_*.nc
 
-    polar2grid.sh -r omps_edr -w hdf5 -p s_ColumnamountSO2_PBL --grid-configs ${HOME}/my_grid.yaml -g my_omps_grid -f /data/*.nc
+    polar2grid.sh -r omps_edr -w awips_tiled -p ColumnAmountO3 s_ColumnamountSO2_STL -g lcc_conus_1km --sector-id LCC --letters --compress -f /omps/V8TOS*.nc

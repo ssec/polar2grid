@@ -48,14 +48,14 @@ What's New?
 
 .. ifconfig:: not is_geo2grid
 
-    Polar2Grid Version 3.2 is now available. This is a minor
+    Polar2Grid Version 3.3 is now available. This is a minor
     update that includes support for more VIIRS Science Products.
 
     Included in this release:
 
     .. include:: NEWS.rst
         :start-line: 6
-        :end-line: 18
+        :end-line: 19
 
     For more details on what's new in this version and past versions see the
     `Polar2Grid Release Notes <https://raw.githubusercontent.com/ssec/polar2grid/main/NEWS.rst>`_
