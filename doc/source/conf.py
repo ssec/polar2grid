@@ -61,7 +61,6 @@ _POLAR2GRID_IMAGES = (
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/viirs/aws/NOAA21_VIIRS_Aggregated_AWS_example.png",
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/metop/metop-sga1_metimage_true_color_20261105_161143_lcc_fit.jpg",
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/metop/my_metimage_file.png",
-
     # Only used by readers/viirs_edr_flood.rst, which is excluded from both builds.
     # Left here pending review rather than deleted:
     # "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_2_1_examples/flood/Flood_Legend.png",

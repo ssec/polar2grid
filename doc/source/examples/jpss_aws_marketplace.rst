@@ -69,9 +69,9 @@ substitution to generate the true color GeoTIFF:
           -f $(search_noaa_s3_viirs.sh -s n21 -b I01 -b M03 -b M04 -b M05 -b GITCO -b GMTCO \
           --start-time 2026-12-01T20:44 --end-time 2026-12-01T20:49)
 
-The outcome is a 5 granule true color GeoTIFF image starting at 20:43 UTC 
-and ending at 20:50 UTC. The image is shown below 
-(``noaa21_viirs_true_color_20261201_204314_wgs84_fit.tif``) with 
+The outcome is a 5 granule true color GeoTIFF image starting at 20:43 UTC
+and ending at 20:50 UTC. The image is shown below
+(``noaa21_viirs_true_color_20261201_204314_wgs84_fit.tif``) with
 added border and grid overlays.
 
 .. raw:: latex

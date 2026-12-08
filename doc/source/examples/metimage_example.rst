@@ -6,9 +6,9 @@ Polar2Grid output files.
 
 The METimage instrument (also known as the Visible/Infrared Imager, or VII)
 flies on the EUMETSAT Metop Second Generation A (Metop-SG-A) satellite series.
-Polar2Grid reads METimage Level 1B Radiance NetCDF4 files created by Metop-SG 
+Polar2Grid reads METimage Level 1B Radiance NetCDF4 files created by Metop-SG
 direct broadcast software distributed through the `EUMETSAT NWP SAF <https://nwp-saf.eumetsat.int/site/software/metop-sg-direct-broadcast-software/>`_ or from
-the EUMETSAT archive using the ``metimage_l1b_nc`` reader.  Input files 
+the EUMETSAT archive using the ``metimage_l1b_nc`` reader.  Input files
 follow the WMO naming convention, for example::
 
     W_XX-EUMETSAT-Darmstadt,SAT,SGA1-VII-1B-RAD_C_EUMT_20261112155737_L_V_20261105161143_20261105162422_C_N_T__.nc
@@ -78,14 +78,14 @@ Create a METimage true color image from a Metop-SGA1 overpass acquired on
 
     \newpage
 
-Create an image centered on the city of Houston, Texas. Use the 
+Create an image centered on the city of Houston, Texas. Use the
 `p2g_grid_helper.sh` utility script to create a yaml file outlining the parameters of my image. See the :ref:`util_p2g_grid_helper` section for more information.
 
 .. code-block:: bash
 
     p2g_grid_helper.sh houston -95.36 29.75 750 750 1000 750 > houston_grid.yaml
 
-Provide my new grid definition to polar2grid.sh to create a true color 
+Provide my new grid definition to polar2grid.sh to create a true color
 image over my defined region.
 
 .. code-block:: bash
@@ -105,16 +105,16 @@ image, and write the output to the file "my_metimage_file.png".
 
     METimage True color subset image with overlays (my_metimage_file.png).
 
-Create an HDF5 single band file that includes latitudes and longitudes, reprojected to the default Plate Carrée 
+Create an HDF5 single band file that includes latitudes and longitudes, reprojected to the default Plate Carrée
 projection  for the `vii_865` near-infrared channel. The command will create a large
-reprojected 8617x9593 pixel file for our 13 minute overpass. 
+reprojected 8617x9593 pixel file for our 13 minute overpass.
 
 .. code-block:: bash
-                    
+
     polar2grid.sh -r metimage_l1b_nc -w hdf5 -p vii_865 --add-geolocation -f W_XX-EUMETSAT-Darmstadt,SAT,SGA1-VII-1B-RAD_C_EUMT*20261105161143_20261105162422*.nc
 
 The output `metop-sga1_metimage_20261105_161143.h5` file contains band `vii_865` reflectances of type float.
-The file includes latitudes and longitude arrays for each pixel of type double. The following is `ncdump` output of the HDF5 header 
+The file includes latitudes and longitude arrays for each pixel of type double. The following is `ncdump` output of the HDF5 header
 information.
 
 .. code-block:: bash
