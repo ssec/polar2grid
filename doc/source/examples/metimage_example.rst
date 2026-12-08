@@ -61,7 +61,7 @@ Create a METimage true color image from a Metop-SGA1 overpass acquired on
 
 .. code-block:: bash
 
-    polar2grid.sh -r metimage_l1b_nc -w geotiff -p true_color -g lcc_fit -f /data/input_metimage
+    polar2grid.sh -r metimage_l1b_nc -w geotiff -p true_color -g lcc_fit -f W_XX-EUMETSAT-Darmstadt,SAT,SGA1-VII-1B-RAD_C_EUMT_20261112155737_L_V_20261105161143_20261105162422_C_N_T__.nc
 
 .. raw:: latex
 
