@@ -12,6 +12,8 @@ Version 3.3.0 (unreleased)
   * Ice Age, Ice Thickness
 
 * New JPSS OMPS EDR readers.
+* New Metop-SG METimage example section.
+* Updated JPSS AWS example section.
 * New JPSS VIIRS RGBs supported.
 * GAASP Windspeed array now supported.
 * Code cleanup, bug fixes and efficiency improvements.
