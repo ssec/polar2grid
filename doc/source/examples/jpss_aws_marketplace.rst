@@ -66,7 +66,7 @@ and ending at 20:50 UTC. The image is shown below
 (``noaa21_viirs_true_color_20261201_204314_wgs84_fit.tif``) with
 added border and grid overlays.
 
-.. figure:: ../_static/example_images/NOAA21_VIIRS_Aggregated_AWS_example.png
+.. figure:: ../_static/example_images/NOAA21_VIIRS_Aggregated_AWS_Dec_2026_example.png
     :width: 100%
     :align: center
 

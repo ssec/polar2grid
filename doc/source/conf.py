@@ -58,7 +58,7 @@ _POLAR2GRID_IMAGES = (
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/amsr2/GAASP_Rain_Rate_example_with_overlays.png",
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/amsr2/GAASP_WSPD_example_with_overlays.png",
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/viirs/aws//NOAA21_NA_orbit_track_2026_12_01.gif",
-    "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/viirs/aws/NOAA21_VIIRS_Aggregated_AWS_example.png",
+    "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/viirs/aws/NOAA21_VIIRS_Aggregated_AWS_Dec_2026_example.png",
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/metop/metop-sga1_metimage_true_color_20261105_161143_lcc_fit.jpg",
     "https://bin.ssec.wisc.edu/pub/CSPP/p2g_v_3_0_examples/metop/my_metimage_file.png",
     # Only used by readers/viirs_edr_flood.rst, which is excluded from both builds.
