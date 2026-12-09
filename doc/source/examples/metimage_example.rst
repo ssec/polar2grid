@@ -71,14 +71,14 @@ Create a METimage true color image from a Metop-SGA1 overpass acquired on
     METimage True color image in Lambert Conformal Conic (LCC) projection (metop-sga1_metimage_true_color_20261105_161143_lcc_fit.tif).
 
 Create an image centered on the city of Houston, Texas. Use the
-`p2g_grid_helper.sh` utility script to create a yaml file outlining the parameters of my image. See the :ref:`util_p2g_grid_helper` section for more information.
+`p2g_grid_helper.sh` utility script to create a yaml file outlining the parameters of your image. See the :ref:`util_p2g_grid_helper` section for more information.
 
 .. code-block:: bash
 
     p2g_grid_helper.sh houston -95.36 29.75 750 750 1000 750 > houston_grid.yaml
 
-Provide my new grid definition to polar2grid.sh to create a true color
-image over my defined region.
+Provide your new grid definition to polar2grid.sh to create a true color
+image over the defined region.
 
 .. code-block:: bash
 
@@ -138,5 +138,3 @@ information.
   		    :origin_y = 67.77585 ;
       } // group wgs84_fit
     }
-
-    \newpage
