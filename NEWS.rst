@@ -1,7 +1,7 @@
 Release Notes
 =============
 
-Version 3.3.0 (unreleased)
+Version 3.3.0 (2026-12-14)
 --------------------------
 
 * New Metop-SG METimage (VII) Level 1b reader.
